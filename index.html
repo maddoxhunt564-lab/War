@@ -1,0 +1,40 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>War Card Game</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>Welcome to the War Card Game!</h1>
+    <div class="practice-area" id="practice">
+</header>
+
+<main>
+    <!-- simplified three-column layout: left, center, right -->
+    <div id="gameArea" class="game-area">
+      <div class="player-column" id="player1">
+        <div class="slot-label" id="player1-label">Player 1</div>
+        <div class="card" id="player1-card">Card</div>
+        <div class="deck-slot" id="player1-deck">Deck</div>
+     <div class="suit" id="suit-display-1">Suit</div>
+      </div>
+
+      <div class="center-column" id="center">
+        <button id="draw-button" class="draw-button">Draw</button>
+      </div>
+      
+      <div class="player-column" id="player2">
+        <div class="slot-label" id="player2-label">Player 2</div>
+        <div class="card" id="player2-card">Card</div>
+       <div class="deck-slot" id="player2-deck">Deck</div>
+      <div class="suit" id="suit-display-2">Suit</div>
+      </div>
+    </div>
+</main>
+
+<!-- Load jQuery first, then your script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
